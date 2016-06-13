@@ -179,3 +179,5 @@ I pledge to honour the ethos of AfrikaBurn by being an active participant in Tan
 magic of the community by gifting, participating and leaving no trace. I promise to be lekker, and not be kak.
 
 • I have read and agree to the pledge.
+
+_See [Questionnaire](https://github.com/AfrikaBurn/website/wiki/Questionnaire) for Top level of section._
