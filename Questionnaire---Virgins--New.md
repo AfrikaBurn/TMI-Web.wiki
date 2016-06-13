@@ -1,3 +1,4 @@
+_See [Questionnaire](https://github.com/AfrikaBurn/website/wiki/Questionnaire) for Top level of section._
 1) New Questionnaire – Virgins
 
 Welcome!
@@ -11,7 +12,7 @@ Form content:
 1) Did you know that AfrikaBurn is not a party or music festival?*
 
 • Yes.
-
+_See [Questionnaire](https://github.com/AfrikaBurn/website/wiki/Questionnaire) for Top level of section._
 • I do now.
 
 2) Are you aware that you’re heading to the desert, where the sun and wind will do their best to kill you, and destroy everything you bring with you?
