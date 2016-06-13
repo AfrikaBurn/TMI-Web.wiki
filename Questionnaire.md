@@ -6,7 +6,7 @@ This year we will have two questionnaires.
 
 2) To update people who have filled out the Burner Bio to new rules, e.g. New Drone Laws in South Afrika. [Draft](https://github.com/AfrikaBurn/website/wiki/Questionnaire---Existing-Bio)
 
-The old questionnaire can be found [here](https://github.com/AfrikaBurn/website/wiki/Old-Questionnaire).
+The old questionnaire can be found [here](https://github.com/AfrikaBurn/website/wiki/Questionnaire---old).
 
 
 # Implementation Suggestion
