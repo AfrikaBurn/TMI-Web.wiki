@@ -23,4 +23,4 @@ The old questionnaire can be found [here](https://github.com/AfrikaBurn/website/
 
 3) When complete tell them to check their email for registration link.
 
-4) Takes them to the Burner Bio-Registration from email link.
+4) Takes them to the Burner [Bio-Registration from](https://github.com/AfrikaBurn/website/wiki/Burner-Bio) email link.
