@@ -1,4 +1,4 @@
-2) Existing Bios
+_See [Questionnaire](https://github.com/AfrikaBurn/website/wiki/Questionnaire) for Top level of section._
 
 Preamble:
 
@@ -67,3 +67,5 @@ I pledge to honour the ethos of AfrikaBurn by being an active participant in Tan
 community by gifting, participating and leaving no trace.
 
 • I have read and agree to the pledge.
+
+_See [Questionnaire](https://github.com/AfrikaBurn/website/wiki/Questionnaire) for Top level of section._
