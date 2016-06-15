@@ -11,14 +11,23 @@ Alternatively, Field Permissions need to be set programmatically, as the Field P
 https://www.drupal.org/project/examples
 
 First Name (private)
+
 Last Name (private)
+
 User Name
+
 Primary Email (private)
+
 Secondary Email (private)
+
 SA ID or Passport Number (private)
+
 Nationality and Home City (Google Auto complete?) 
+
 Date of Birth (private)
+
 Gender (Male/Female/Other)
+
 Mobile Number (private)
 _Don't want to enter your number for privacy reasons? No problem - just enter 'NO', and proceed, thanks. (just be aware that once your ticket is confirmed, one of the ways that's done is by a text to your number - and if there are any last-minute updates, which are also sent via mail & text, a text is the best way to get it to you soonest)_
 
