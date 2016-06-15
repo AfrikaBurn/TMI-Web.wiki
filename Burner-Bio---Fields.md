@@ -64,6 +64,8 @@ How did you participate? Did you volunteer, and if so, how?
 The Gift 2015 2015 (The Gift) Involvement
 How did you participate? Did you volunteer, and if so, how?
 
+Have you been to other burns?
+
 Are you human? reCAPTCHA - I am Human Burner Bio Terms & Conditions
 
 By registering you agree, through your use of this service, to AfrikaBurn storing your details for the purpose of verifying ticket purchase with its ticketing agent. AfrikaBurn is bound by a Privacy Policy and is committed to protecting your private information and will not under any circumstances share your personal details with any other third party other than the appointed ticketing agent. Click here to accept the Terms & Conditions*
